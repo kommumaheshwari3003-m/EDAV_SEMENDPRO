@@ -1,0 +1,500 @@
+student_id,dept,CGPA,Internship,certifications,placed,ctc_lpa
+0,Electronics And Communication,6.28,No,1,No,67
+1,Computer Science,5.37,No,0,No,79.33
+2,Information Technology,5.83,No,1,No,65
+3,Information Technology,5.75,Yes,0,No,56
+4,Mechanical,7.69,No,0,No,85.8
+5,Electronics And Communication,5.32,No,0,No,55
+6,Computer Science,6.58,No,0,Yes,46
+7,Information Technology,8.76,No,1,Yes,82
+8,Computer Science,6.33,No,2,No,73
+9,Computer Science,8.6,No,1,No,58
+10,Computer Science,8.9,Yes,1,No,58
+11,Electrical,6.51,No,1,No,69.6
+12,Computer Science,9.01,Yes,2,No,47
+13,Computer Science,8.4,No,1,No,77
+14,Electronics And Communication,7.31,No,2,No,62
+15,Mechanical,5.8,No,0,No,65
+16,Computer Science,7.54,No,1,No,63
+17,Civil,10.01,Yes,0,No,55
+18,Computer Science,8.15,No,1,Yes,63
+19,Computer Science,5.56,Yes,1,No,60
+20,Civil,8.07,Yes,0,Yes,62
+21,Computer Science,7.11,Yes,1,No,79
+22,Civil,8.22,Yes,0,No,69.8
+23,Electronics And Communication,9.17,Yes,1,Yes,77.4
+24,Electronics And Communication,7.86,Yes,0,No,76.5
+25,Electrical,9.45,No,0,No,52.58
+26,Electrical,8.86,No,1,No,71
+27,Information Technology,8.48,No,1,No,63
+28,Information Technology,5.33,Yes,1,No,76.76
+29,Information Technology,9.61,Yes,0,No,62
+30,Mechanical,9.58,Yes,1,No,64
+31,Electrical,6.1,No,1,No,67
+32,Civil,7.02,No,1,No,61
+33,Electrical,6.51,No,0,No,87
+34,Computer Science,9.01,Yes,1,Yes,62
+35,Information Technology,9.11,Yes,1,No,69
+36,Civil,5.97,Yes,0,No,51
+37,Computer Science,9.27,No,1,No,79
+38,Information Technology,5.96,Yes,1,No,73
+39,Electronics And Communication,8.86,No,0,No,81
+40,Electrical,6.98,No,1,No,78
+41,Civil,6.39,No,0,No,74
+42,Electrical,5.51,No,1,No,49
+43,Electrical,5.89,Yes,1,No,87
+44,Information Technology,8.72,Yes,2,No,77
+45,Electronics And Communication,8.16,Yes,3,No,76
+46,Computer Science,5.16,Yes,1,No,70.89
+47,Electronics And Communication,5.14,Yes,1,No,63
+48,Information Technology,5.11,No,2,No,63
+49,Electronics And Communication,8.48,Yes,0,No,50
+50,Electronics And Communication,8.15,No,0,Yes,75.2
+51,Electrical,5.18,Yes,1,No,54.4
+52,Computer Science,7.89,Yes,1,No,40.89
+53,Electrical,5.5,No,3,No,80
+54,Electronics And Communication,9.56,No,3,Yes,74
+55,Computer Science,9.38,No,1,Yes,60.4
+56,Electronics And Communication,8.7,No,0,No,63
+57,Civil,9.96,No,0,No,68
+58,Electronics And Communication,8.91,No,0,Yes,74
+59,Electrical,8.73,Yes,1,Yes,52.6
+60,Computer Science,7.65,No,2,No,74
+61,Computer Science,6.17,No,0,No,84.2
+62,Information Technology,6.06,No,0,No,86.5
+63,Information Technology,6.3,No,0,No,61
+64,Information Technology,8.1,No,1,Yes,80
+65,Mechanical,5.58,No,0,No,54
+66,Computer Science,6.53,Yes,1,No,83
+67,Information Technology,6.87,Yes,0,No,80.92
+68,Computer Science,6.22,No,2,No,69.7
+69,Mechanical,7.61,No,0,No,73
+70,Electrical,9.12,Yes,1,No,82
+71,Information Technology,9.11,No,0,Yes,75
+72,Computer Science,8.5,No,3,Yes,84.86
+73,Information Technology,7.51,No,0,No,64.6
+74,Information Technology,7.6,Yes,1,No,56.6
+75,Civil,6.04,No,0,Yes,59
+76,Mechanical,9.44,No,0,Yes,66.5
+77,Mechanical,6.16,No,0,No,64
+78,Information Technology,5.85,Yes,0,No,84
+79,Computer Science,8.5,No,1,No,69
+80,Civil,5.78,No,0,No,69
+81,Computer Science,6.69,No,1,No,81.7
+82,Mechanical,5.41,No,0,No,63
+83,Information Technology,6.11,No,0,No,84
+84,Mechanical,6.22,No,0,No,70
+85,Electronics And Communication,5.57,No,2,No,83.84
+86,Computer Science,8.77,No,0,No,62
+87,Computer Science,9.39,Yes,0,Yes,59.6
+88,Civil,7.12,No,1,No,66
+89,Mechanical,9.85,Yes,1,No,84
+90,Civil,5.58,Yes,1,No,85
+91,Information Technology,6.76,No,1,No,52
+92,Electrical,5.99,No,1,No,60.23
+93,Information Technology,8.52,Yes,2,No,52
+94,Electronics And Communication,7.48,No,0,No,58
+95,Computer Science,8.41,No,1,Yes,73
+96,Computer Science,9.26,No,2,Yes,76
+97,Information Technology,7.77,Yes,0,No,70.5
+98,Information Technology,7.65,No,0,No,69
+99,Mechanical,9.19,Yes,0,No,54
+,Computer Science,6.54,Yes,0,No,45
+,Civil,6.74,No,0,No,63
+,Mechanical,8.54,No,1,No,77
+,Information Technology,7.96,No,2,No,73
+,Electrical,6.31,No,0,No,69
+,Information Technology,6.74,Yes,1,No,59
+,Information Technology,7.7,No,0,No,61.08
+,Information Technology,7.5,No,1,No,82
+,Civil,5.89,Yes,1,No,61
+,Information Technology,9.57,No,1,Yes,52
+,Information Technology,9.07,Yes,1,No,69.5
+,Electronics And Communication,7.62,No,1,No,51
+,Electrical,8.23,Yes,0,Yes,58
+,Information Technology,9.09,No,1,Yes,73.96
+,Computer Science,5.44,Yes,0,No,65
+,Electrical,5.88,Yes,0,No,73
+,Information Technology,7.5,No,1,No,68.2
+,Information Technology,8.76,No,1,No,77
+,Information Technology,5.32,No,3,No,76
+,Mechanical,10.37,No,0,No,60.8
+,Information Technology,7.46,No,2,No,58
+,Electronics And Communication,7.23,Yes,1,No,64
+,Information Technology,6.74,No,1,No,66.5
+,Information Technology,6.1,No,1,No,74
+,Mechanical,8.87,No,2,No,67
+,Information Technology,9.6,No,1,Yes,84
+,Information Technology,7.42,No,1,No,79
+,Computer Science,10.17,No,2,No,72
+,Electronics And Communication,9.07,No,0,Yes,80.4
+,Information Technology,6.92,No,1,No,76.7
+,Mechanical,8.66,No,0,No,62
+,Computer Science,6.96,No,0,No,74.9
+,Mechanical,7.3,Yes,1,No,67
+,Computer Science,5.59,Yes,1,No,73
+,Mechanical,8.5,No,1,No,77.44
+,Computer Science,5.45,Yes,0,No,72
+,Mechanical,9.5,No,0,Yes,47
+,Information Technology,9.16,No,0,No,67
+,Electrical,6.19,No,0,No,82
+,Electrical,6.41,No,0,No,77
+,Computer Science,7.22,Yes,1,No,65
+,Electronics And Communication,8.28,No,0,Yes,66
+,Information Technology,6.39,No,3,No,85
+,Computer Science,7.62,Yes,2,No,77.67
+,Computer Science,6.08,No,2,No,52
+,Civil,5.25,Yes,0,No,89.4
+,Information Technology,4.97,No,1,No,62
+,Mechanical,5.66,No,0,No,70
+,Electrical,8.93,Yes,0,No,77
+,Computer Science,9.45,No,1,No,44
+,Electrical,7.14,No,0,No,71
+,Information Technology,7.97,No,0,No,65
+,Computer Science,5.39,Yes,1,No,75.4
+,Electronics And Communication,7.95,No,2,No,49
+,Civil,5.81,No,0,No,53
+,Electronics And Communication,8.31,No,2,No,51.57
+,Information Technology,9.32,Yes,0,No,84.2
+,Computer Science,6.42,No,2,No,66.5
+,Computer Science,8.94,No,1,No,67
+,Computer Science,5.47,Yes,0,No,52
+,Electronics And Communication,6.63,No,0,No,87
+,Mechanical,5.79,No,0,No,55.6
+,Computer Science,7.04,Yes,1,No,74.2
+,Computer Science,5.77,Yes,1,No,63
+,Civil,6.75,Yes,3,No,67.16
+,Computer Science,7.25,Yes,0,No,63.3
+,Electrical,6.09,Yes,0,Yes,62
+,Information Technology,8.52,Yes,1,Yes,67.9
+,Computer Science,9.13,Yes,1,No,48
+,Computer Science,6.69,Yes,1,No,59.96
+,Civil,6.12,Yes,1,No,63.4
+,Information Technology,5.95,No,2,No,80
+,Information Technology,9.74,No,1,No,73
+,Civil,8.23,No,0,No,52
+,Civil,7.41,Yes,0,No,73.24
+,Information Technology,6.07,Yes,0,No,63
+,Electronics And Communication,7.64,Yes,0,No,59
+,Information Technology,6.15,Yes,1,No,73
+,Electrical,10.07,No,1,No,68
+,Mechanical,9.11,No,1,Yes,77.8
+,Information Technology,5.33,Yes,1,No,65
+,Computer Science,7.64,No,2,No,62
+,Electronics And Communication,6.34,No,1,No,52
+,Civil,6.58,No,0,No,65
+,Electrical,9.17,Yes,2,No,56.28
+,Civil,7.75,Yes,1,No,88
+,Computer Science,6.53,No,1,No,52
+,Computer Science,6.32,Yes,1,No,78.5
+,Electronics And Communication,9.15,No,1,No,61.8
+,Information Technology,7.85,Yes,0,No,54
+,Computer Science,6.99,Yes,0,No,64
+,Computer Science,6.22,Yes,0,No,67
+,Mechanical,6.62,Yes,0,No,65.2
+,Computer Science,9.47,No,0,No,60
+,Information Technology,7.43,Yes,0,No,52
+,Computer Science,6.8,Yes,1,No,66
+,Electronics And Communication,7.22,No,2,No,72
+,Information Technology,8.94,Yes,1,No,83.96
+,Computer Science,6.96,Yes,2,No,67
+,Computer Science,5.97,Yes,0,No,69
+,Computer Science,8.25,Yes,2,No,69
+,Computer Science,7.96,No,1,No,54.2
+,Information Technology,8.5,Yes,2,Yes,70
+,Electronics And Communication,9.52,No,1,Yes,55.68
+,Computer Science,7.04,No,1,No,74
+,Mechanical,5.58,No,0,No,61
+,Mechanical,10.02,No,0,No,41
+,Information Technology,7.33,Yes,1,No,83.33
+,Electrical,7.71,No,0,No,43
+,Mechanical,8.53,No,0,No,62
+,Computer Science,7.95,No,2,No,80.6
+,Information Technology,6.52,No,1,No,58
+,Information Technology,8.97,Yes,0,Yes,67
+,Information Technology,9.21,Yes,1,Yes,74
+,Electrical,7.77,Yes,1,No,62
+,Civil,7.81,No,1,No,
+,Computer Science,6.07,No,3,No,
+,Civil,5.7,No,1,No,
+,Electrical,6.81,No,1,No,
+,Electronics And Communication,6.13,Yes,2,No,
+,Electrical,10,Yes,1,Yes,
+,Computer Science,9.13,No,2,No,
+,Mechanical,8.58,No,1,No,
+,Computer Science,7.21,No,0,No,
+,Civil,5.99,Yes,0,No,
+,Civil,9.69,No,0,Yes,
+,Computer Science,7.14,Yes,1,No,
+,Computer Science,5.27,Yes,2,No,
+,Mechanical,7.65,Yes,1,No,
+,Mechanical,9.16,No,0,No,
+,Electronics And Communication,8.95,Yes,1,No,
+,Computer Science,5.18,Yes,1,No,
+,Information Technology,9.04,No,0,Yes,
+,Information Technology,6.52,No,1,No,
+,Information Technology,5.62,Yes,0,No,
+,Computer Science,9.71,Yes,1,No,
+,Computer Science,9.06,No,1,Yes,
+,Information Technology,8.29,No,2,No,
+,Mechanical,7.72,No,1,No,
+,Computer Science,9.47,No,1,Yes,
+,Information Technology,9.22,Yes,1,No,
+,Computer Science,9.02,No,0,No,
+,Information Technology,7.67,No,2,No,
+,Civil,9.68,No,0,Yes,
+,Electrical,10.27,No,1,No,
+,Electronics And Communication,5.49,Yes,2,No,
+,Mechanical,9.43,Yes,1,No,
+,Civil,7.6,Yes,0,No,
+,Electrical,7.42,Yes,1,No,
+,Computer Science,8.51,No,0,No,
+,Computer Science,5.21,No,3,No,
+,Information Technology,7.75,No,0,Yes,
+,Electronics And Communication,9.68,Yes,0,Yes,
+,Civil,6.47,No,1,No,
+,Information Technology,6.7,Yes,1,No,
+,Computer Science,9.5,Yes,1,No,
+,Mechanical,6.96,No,1,No,
+,Electrical,6.72,Yes,2,No,
+,Electronics And Communication,6.87,No,1,No,
+,Information Technology,7.6,Yes,0,No,
+,Computer Science,8.32,No,1,No,
+,Information Technology,9,No,1,No,
+,Electrical,7.43,No,1,No,
+,Mechanical,8.66,No,0,Yes,
+,Civil,8.05,Yes,0,No,
+,Information Technology,7.13,Yes,1,No,
+,Information Technology,8.41,No,1,Yes,
+,Electronics And Communication,8.97,No,1,No,
+,Civil,7.42,No,1,No,
+,Information Technology,5.58,No,2,No,
+,Electrical,5.47,No,0,No,
+,Information Technology,6.34,No,1,No,
+,Electronics And Communication,6.23,No,0,No,
+,Computer Science,8.46,No,0,Yes,
+,Electronics And Communication,4.89,No,1,No,
+,Mechanical,8.92,No,0,No,
+,Civil,6.2,No,0,No,
+,Civil,6.91,No,1,No,
+,Computer Science,7.77,Yes,1,No,
+,Information Technology,5.8,Yes,0,No,
+,Electronics And Communication,9.26,No,2,Yes,
+,Mechanical,5.78,Yes,1,No,
+,Mechanical,7.11,Yes,0,No,
+,Civil,9.29,No,0,No,
+,Electronics And Communication,8.23,No,0,Yes,
+,Electronics And Communication,6.31,Yes,1,No,
+,Mechanical,6.89,No,2,No,
+,Computer Science,8.51,Yes,0,No,
+,Civil,9.58,No,0,No,
+,Information Technology,9.25,No,0,No,
+,Computer Science,6.27,No,0,No,
+,Civil,9.79,Yes,1,Yes,
+,Computer Science,4.84,Yes,2,No,
+,Electronics And Communication,5.6,Yes,0,No,
+,Civil,9.21,Yes,0,No,
+,Civil,6.29,No,0,No,
+,Computer Science,4.85,No,2,Yes,
+,Computer Science,5.8,Yes,2,No,
+,Electronics And Communication,7.44,Yes,1,No,
+,Information Technology,8.77,Yes,2,No,
+,Civil,7.81,No,0,No,
+,Civil,6.09,Yes,1,No,
+,Electronics And Communication,7.56,Yes,0,Yes,
+,Information Technology,9.97,Yes,0,No,
+,Electronics And Communication,8.64,No,1,No,
+,Computer Science,6.72,Yes,0,No,
+,Electrical,10.13,No,2,Yes,
+,Information Technology,9.02,No,0,No,
+,Computer Science,5.62,Yes,1,No,
+,Electrical,4.96,Yes,0,No,
+,Computer Science,6.05,No,1,No,
+,Information Technology,8.9,No,2,Yes,
+,Computer Science,6.15,Yes,1,No,
+,Civil,7.88,Yes,0,No,
+,Mechanical,5.87,Yes,0,No,
+,Civil,9.2,No,0,Yes,
+,Information Technology,6.32,No,0,No,
+,Electrical,9.84,No,1,No,
+,Computer Science,9.47,Yes,0,No,
+,Computer Science,4.59,No,1,No,
+,Computer Science,7.22,No,0,No,
+,Mechanical,5.44,Yes,0,No,
+,Computer Science,9.17,No,2,No,
+,Civil,7.76,No,0,Yes,
+,Mechanical,4.87,Yes,1,No,
+,Computer Science,5.16,Yes,0,No,
+,Computer Science,6.77,Yes,1,No,
+,Electronics And Communication,9.28,No,0,No,
+,Electronics And Communication,8.81,No,1,No,
+,Information Technology,9.7,No,0,Yes,
+,Computer Science,7.09,Yes,1,No,
+,Electrical,4.96,No,0,No,
+,Electronics And Communication,9.89,Yes,0,No,
+,Information Technology,4.77,Yes,0,No,
+,Mechanical,9.52,Yes,0,Yes,
+,Mechanical,6.86,Yes,0,No,
+,Electronics And Communication,5.29,No,0,No,
+,Information Technology,8.04,Yes,1,No,
+,Computer Science,9.7,Yes,2,No,
+,Electronics And Communication,10.26,No,0,Yes,
+,Electronics And Communication,5.73,No,1,No,
+,Information Technology,6.35,Yes,0,No,
+,Information Technology,8.32,Yes,0,Yes,
+,Electrical,8.22,Yes,1,No,
+,Information Technology,8.49,No,1,No,
+,Mechanical,6.2,No,0,No,
+,Mechanical,9.46,No,0,No,
+,Electronics And Communication,7.94,Yes,1,No,
+,Civil,9.52,No,0,Yes,
+,Computer Science,7.63,No,1,No,
+,Information Technology,6.77,Yes,1,No,
+,Mechanical,10.04,No,1,Yes,
+,Mechanical,8.14,No,0,No,
+,Electronics And Communication,8.96,No,0,No,
+,Computer Science,9.55,No,0,No,
+,Electrical,8.1,No,0,No,
+,Information Technology,7.62,No,2,No,
+,Electrical,5.28,No,0,No,
+,Electronics And Communication,5.41,No,1,No,
+,Mechanical,6.16,Yes,0,No,
+,Electronics And Communication,5.44,No,0,No,
+,Computer Science,5.91,Yes,1,No,
+,Electronics And Communication,6.24,Yes,0,No,
+,Computer Science,6.57,No,0,No,
+,Information Technology,6.75,No,1,No,
+,Electronics And Communication,5.4,No,0,No,
+,Computer Science,4.79,No,1,No,
+,Computer Science,8.62,No,0,No,
+,Electrical,7.98,No,0,No,
+,Information Technology,7.29,No,0,No,
+,Computer Science,7.76,Yes,2,No,
+,Computer Science,9.53,No,1,No,
+,Information Technology,7.61,No,0,No,
+,Information Technology,7.91,No,0,No,
+,Civil,9.97,No,1,Yes,
+,Mechanical,9.54,No,0,No,
+,Mechanical,7.17,Yes,0,No,
+,Information Technology,8.04,Yes,0,No,
+,Mechanical,5.87,No,1,No,
+,Computer Science,7.81,No,0,No,
+,Computer Science,9.81,Yes,0,Yes,
+,Information Technology,8.02,No,0,No,
+,Computer Science,9.88,No,0,No,
+,Information Technology,6.78,Yes,1,No,
+,Electronics And Communication,10.08,No,1,No,
+,Information Technology,8.09,Yes,0,No,
+,Computer Science,4.85,No,1,No,
+,Mechanical,7.79,No,1,Yes,
+,Electronics And Communication,6.78,No,0,No,
+,Information Technology,5.23,No,0,No,
+,Civil,8.82,No,0,No,
+,Mechanical,6,No,0,No,
+,Electronics And Communication,9,Yes,0,No,
+,Computer Science,6.49,No,1,No,
+,Mechanical,5.8,No,0,No,
+,Information Technology,10,Yes,1,No,
+,Electronics And Communication,6.38,No,1,No,
+,Electronics And Communication,7.66,Yes,2,Yes,
+,Electronics And Communication,8.1,No,2,No,
+,Information Technology,7.36,Yes,0,No,
+,Electrical,9.95,Yes,0,No,
+,Mechanical,8.01,No,1,No,
+,Electronics And Communication,7.19,No,1,No,
+,Information Technology,9.2,No,1,No,
+,Computer Science,5.81,No,0,No,
+,Information Technology,7.98,Yes,1,No,
+,Mechanical,9.75,Yes,1,No,
+,Information Technology,8.36,Yes,2,No,
+,Computer Science,9.09,No,2,No,
+,Electrical,8.36,Yes,0,Yes,
+,Information Technology,9.46,No,0,No,
+,Electronics And Communication,9.83,Yes,2,No,
+,Electrical,6.48,Yes,0,No,
+,Electronics And Communication,6.14,Yes,1,No,
+,Computer Science,7.87,No,1,No,
+,Mechanical,8.39,Yes,0,No,
+,Computer Science,6.22,Yes,2,No,
+,Electrical,4.61,No,0,No,
+,Civil,6.57,Yes,0,Yes,
+,Information Technology,9.75,No,0,No,
+,Computer Science,8.81,No,0,Yes,
+,Electrical,7.02,Yes,2,No,
+,Computer Science,6.19,No,1,No,
+,Computer Science,6.3,No,1,No,
+,Mechanical,5.81,No,0,No,
+,Electrical,5.93,Yes,3,Yes,
+,Mechanical,9.25,Yes,0,No,
+,Electrical,9.52,No,0,No,
+,Computer Science,5.75,Yes,0,No,
+,Computer Science,5.47,No,0,No,
+,Electrical,6.6,No,1,No,
+,Civil,7.27,Yes,1,No,
+,Civil,6.19,No,0,No,
+,Information Technology,6.26,Yes,1,No,
+,Computer Science,6.25,Yes,1,No,
+,Mechanical,8.52,No,0,No,
+,Civil,8.46,Yes,0,Yes,
+,Information Technology,8.33,No,1,No,
+,Civil,7.27,No,0,No,
+,Computer Science,9.84,No,0,No,
+,Electrical,10.07,No,0,Yes,
+,Electrical,5.73,Yes,1,No,
+,Electronics And Communication,5.74,No,1,No,
+,Computer Science,7.35,No,0,No,
+,Computer Science,5.82,Yes,0,No,
+,Civil,7.54,Yes,1,No,
+,Information Technology,8.36,No,0,No,
+,Electronics And Communication,7.19,Yes,0,No,
+,Civil,6.69,No,0,No,
+,Computer Science,7.86,No,2,No,
+,Electronics And Communication,10,Yes,2,No,
+,Information Technology,6.17,No,1,No,
+,Mechanical,8.54,Yes,0,No,
+,Mechanical,5.08,Yes,0,No,
+,Information Technology,5.01,No,1,No,
+,Mechanical,7.46,Yes,1,No,
+,Electronics And Communication,5.03,No,0,No,
+,Electrical,4.96,No,0,No,
+,Mechanical,5.45,No,0,No,
+,Mechanical,7.64,Yes,0,No,
+,Electronics And Communication,8.65,No,1,No,
+,Computer Science,6.4,No,0,No,
+,Computer Science,8.68,No,0,No,
+,Computer Science,5.66,Yes,0,No,
+,Information Technology,7.7,No,1,No,
+,Electronics And Communication,6.75,No,0,No,
+,Computer Science,8.74,No,0,No,
+,Civil,10.03,Yes,0,Yes,
+,Information Technology,9.37,Yes,1,No,
+,Information Technology,5.36,Yes,1,No,
+,Mechanical,9.33,Yes,0,No,
+,Civil,5.73,Yes,0,No,
+,Electrical,9.53,No,0,No,
+,Information Technology,6.3,No,1,No,
+,Mechanical,6.91,Yes,1,No,
+,Mechanical,5.85,No,0,No,
+,Information Technology,5.93,Yes,0,No,
+,Information Technology,8.7,No,2,No,
+,Computer Science,9.44,Yes,3,Yes,
+,Computer Science,7.95,Yes,0,No,
+,Computer Science,9.06,Yes,0,No,
+,Information Technology,8.92,No,1,No,
+,Computer Science,6.59,No,0,No,
+,Information Technology,5.18,No,1,No,
+,Electronics And Communication,5.04,No,0,No,
+,Mechanical,6.68,No,1,No,
+,Information Technology,6.41,No,1,No,
+,Electrical,5.66,No,0,No,
+,Mechanical,5.91,Yes,0,No,
+,Civil,5.6,Yes,0,No,
+,Information Technology,9.41,No,0,No,
+,Electronics And Communication,5.38,No,1,No,
+,Information Technology,8.13,Yes,1,No,
+,Electrical,7.79,No,1,No,
+,Mechanical,8.02,Yes,0,Yes,
+,Civil,5.72,No,2,No,
+,Electronics And Communication,6.88,Yes,0,No,
+,Computer Science,5.7,Yes,0,No,
+,Mechanical,7.1,No,0,No,
